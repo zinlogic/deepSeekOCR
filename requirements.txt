@@ -1,0 +1,31 @@
+# Requisitos del proyecto DeepSeek-OCR
+# Nota: no pongas el texto del error en este archivo. En su lugar se incluyen los paquetes necesarios
+transformers==4.46.3
+tokenizers==0.20.3
+PyMuPDF
+img2pdf
+einops
+easydict
+addict
+Pillow
+numpy
+matplotlib
+
+# PyTorch: elegir la versión que coincida con tu CUDA y Python.
+# En Windows, las ruedas con soporte CUDA suelen instalarse desde el índice de PyTorch.
+# Ejemplo para CUDA 11.8 (ajusta si tu CUDA es otra versión):
+#   pip install --extra-index-url https://download.pytorch.org/whl/cu118 torch==2.6.0+cu118 torchvision torchaudio
+# Puedes incluir la URL de índice directamente en este archivo para que pip la use al instalar:
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.6.0+cu118
+torchvision
+torchaudio
+
+# vllm: biblioteca opcional para inferencia rápida; puede necesitar compilación nativa y no siempre
+# está disponible o es fácil de instalar en Windows. Si estás en Windows y tienes problemas, considera
+# usar la variante HF (sin vllm) o usar Linux.
+vllm
+
+# Si prefieres instalar la versión CPU-only de PyTorch en vez de la variante CUDA, elimina
+# la línea --extra-index-url y usa simplemente:
+# torch
