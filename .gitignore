@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyTorch / Deep Learning
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+checkpoints/
+logs/
+runs/
+wandb/
+
+# Modelos grandes (excluir archivos del modelo)
+*.safetensors
+model*.bin
+pytorch_model.bin
+model-*.safetensors
+
+# Datos temporales y cache
+.cache/
+*.log
+*.tmp
+*.temp
+
+# Archivos de salida del OCR
+**/page_*/
+**/result.mmd
+**/result_full.mmd
+**/result_with_boxes.jpg
+**/images/
+
+# Archivos de prueba temporales
+test_*.py
+temp_*.py
+*_padded.png
+*_padded.jpg
+
+# Sistema operativo
+Thumbs.db
+.DS_Store
+*.lnk
+
+# Archivos sensibles
+.env
+.env.local
+secrets.json
+config_local.py
+
+# Documentos y PDFs (opcional, descomentar si quieres excluirlos)
+# *.pdf
+# *.docx
+
+# Archivos compilados de C
+*.o
+*.so
+*.dylib
+*.dll
+
+model-00001-of-000001.safetensors
+tokenizer.json
