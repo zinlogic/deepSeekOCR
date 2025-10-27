@@ -226,7 +226,22 @@ class llmOCR:
 
         # Prompt optimizado para detección de regiones Y conversión a markdown
         if prompt is None:
+            # prompt = ("<image>\n<|grounding|>Convert the document to markdown format.\n"
+            #                 " Preserve all visible text including headers, footers, and page numbers.\n"
+            #                 "Explicitly detect page headers and footers as separate sections."
+            #                 "Detect and label them explicitly:\n"
+            #                 "Use 'Header:' for text at the top margin.\n"
+            #                 "Use 'Footer:' for text at the bottom margin.\n"
+            #           )
+
+            # prompt = ("<image>\n<|grounding|>Convert the document to markdown format.\n"
+            #                 "Do not remove or alter of page numbers, chapter markers, or section labels.\n"
+            #                 "Do not remove or alter of header, footnotes, endnotes, or appendices."
+            #             )
+
             prompt = "<image>\n<|grounding|>Convert the document to markdown format."
+
+
 
         if self.verbose:
             print(f"🚀 Procesando: {image_path_obj.name}")
